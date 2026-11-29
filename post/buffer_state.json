@@ -195,7 +195,8 @@
     "09B": {
       "text": "【リスク管理表の使い方】\n1. 起きそうなこと\n2. 影響\n3. 事前の備え\n4. 起きたときの対応\n\n白紙に書くだけ。幹部で見せ合うところまでがセットです。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
       "dueAt": "2026-12-06T00:00:00Z",
-      "status": "pending"
+      "status": "scheduled",
+      "id": "6b0c13486bb6589bea714d78"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
