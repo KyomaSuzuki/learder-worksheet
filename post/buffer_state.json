@@ -191,6 +191,11 @@
       "dueAt": "2026-12-05T00:00:00Z",
       "status": "scheduled",
       "id": "6b0abf5b8cbf0dfe50d70524"
+    },
+    "09B": {
+      "text": "【リスク管理表の使い方】\n1. 起きそうなこと\n2. 影響\n3. 事前の備え\n4. 起きたときの対応\n\n白紙に書くだけ。幹部で見せ合うところまでがセットです。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
+      "dueAt": "2026-12-06T00:00:00Z",
+      "status": "pending"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
