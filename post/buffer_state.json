@@ -197,6 +197,11 @@
       "dueAt": "2026-12-06T00:00:00Z",
       "status": "scheduled",
       "id": "6b0c13486bb6589bea714d78"
+    },
+    "10B": {
+      "text": "【予算・収支計画の使い方】\n1. 収入\n2. 支出\n3. 収支と対策\n\n白紙に書くだけ。幹部で見せ合うところまでがセットです。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
+      "dueAt": "2026-12-07T00:00:00Z",
+      "status": "pending"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
