@@ -203,6 +203,11 @@
       "dueAt": "2026-12-07T00:00:00Z",
       "status": "scheduled",
       "id": "6b0d7d596f58797dad66e682"
+    },
+    "11B": {
+      "text": "【事業ドメイン設計の使い方】\n1. 誰に\n2. 何を\n3. どのように\n\n白紙に書くだけ。幹部で見せ合うところまでがセットです。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
+      "dueAt": "2026-12-08T00:00:00Z",
+      "status": "pending"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
