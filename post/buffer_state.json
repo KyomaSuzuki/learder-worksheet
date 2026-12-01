@@ -207,7 +207,8 @@
     "11B": {
       "text": "【事業ドメイン設計の使い方】\n1. 誰に\n2. 何を\n3. どのように\n\n白紙に書くだけ。幹部で見せ合うところまでがセットです。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
       "dueAt": "2026-12-08T00:00:00Z",
-      "status": "pending"
+      "status": "scheduled",
+      "id": "6b0f37184b4a0b17a115398d"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
