@@ -213,7 +213,8 @@
     "12B": {
       "text": "【強みの棚卸しシートの使い方】\n1. 経験\n2. 強み\n3. 証拠\n4. 活かし方\n\n白紙に書くだけ。幹部で見せ合うところまでがセットです。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
       "dueAt": "2026-12-09T00:00:00Z",
-      "status": "pending"
+      "status": "scheduled",
+      "id": "6b10d1c75b599d9cea9cd18a"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
