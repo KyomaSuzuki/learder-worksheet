@@ -225,7 +225,8 @@
     "14B": {
       "text": "【メンバー面談シートの使い方】\n1. 最近の様子\n2. 聞くこと\n3. 聞いたこと\n4. 次の一歩\n\n白紙に書くだけ。幹部で見せ合うところまでがセットです。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
       "dueAt": "2026-12-11T00:00:00Z",
-      "status": "pending"
+      "status": "scheduled",
+      "id": "6b1215155d26d3b54cf09aaa"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
