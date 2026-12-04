@@ -215,6 +215,11 @@
       "dueAt": "2026-12-09T00:00:00Z",
       "status": "scheduled",
       "id": "6b10d1c75b599d9cea9cd18a"
+    },
+    "13B": {
+      "text": "【チームの成長段階診断の使い方】\n1. 今の段階\n2. その根拠\n3. リーダーの動き\n4. 次へ進む条件\n\n白紙に書くだけ。幹部で見せ合うところまでがセットです。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
+      "dueAt": "2026-12-10T00:00:00Z",
+      "status": "pending"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
