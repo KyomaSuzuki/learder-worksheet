@@ -239,6 +239,11 @@
       "dueAt": "2026-12-13T00:00:00Z",
       "status": "scheduled",
       "id": "6b154d488f3fff7d72eb14bf"
+    },
+    "17B": {
+      "text": "【顧客インタビュー設計の使い方】\n1. 確かめたい仮説\n2. 聞く相手\n3. 聞く質問\n4. 判断の基準\n\n白紙に書くだけ。幹部で見せ合うところまでがセットです。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
+      "dueAt": "2026-12-14T00:00:00Z",
+      "status": "pending"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
