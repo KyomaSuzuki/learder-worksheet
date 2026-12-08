@@ -245,6 +245,11 @@
       "dueAt": "2026-12-14T00:00:00Z",
       "status": "scheduled",
       "id": "6b16b49b3dd5cc997372304d"
+    },
+    "18B": {
+      "text": "【リーンキャンバスの使い方】\n1. 課題と顧客\n2. 解決策\n3. 独自の価値\n4. お金の流れ\n\n白紙に書くだけ。幹部で見せ合うところまでがセットです。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
+      "dueAt": "2026-12-15T00:00:00Z",
+      "status": "pending"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
