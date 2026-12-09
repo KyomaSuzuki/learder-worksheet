@@ -255,7 +255,8 @@
     "19B": {
       "text": "【成長の道筋の使い方】\n1. 今の活動×今の対象\n2. 新しい活動×今の対象\n3. 今の活動×新しい対象\n4. 新しい活動×新しい対象\n\n白紙に書くだけ。幹部で見せ合うところまでがセットです。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
       "dueAt": "2026-12-16T00:00:00Z",
-      "status": "pending"
+      "status": "scheduled",
+      "id": "6b1985ce0a32f4c1c04c31ea"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
