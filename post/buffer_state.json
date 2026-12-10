@@ -261,7 +261,8 @@
     "20B": {
       "text": "【ピッチ構成シートの使い方】\n1. 課題\n2. 解決策\n3. 根拠\n4. お願い\n\n白紙に書くだけ。幹部で見せ合うところまでがセットです。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
       "dueAt": "2026-12-17T00:00:00Z",
-      "status": "pending"
+      "status": "scheduled",
+      "id": "6b1aebecd837fce5e692418e"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
