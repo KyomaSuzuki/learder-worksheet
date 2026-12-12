@@ -269,6 +269,11 @@
       "dueAt": "2026-12-18T00:00:00Z",
       "status": "scheduled",
       "id": "6b1c50bcb64bd9c0f1e1d2d5"
+    },
+    "22B": {
+      "text": "【業界研究シートの使い方】\n1. 業界の動き\n2. 仕事の流れ\n3. 惹かれる点\n4. 確認したい点\n\n白紙に書くだけ。幹部で見せ合うところまでがセットです。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
+      "dueAt": "2026-12-19T00:00:00Z",
+      "status": "pending"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
