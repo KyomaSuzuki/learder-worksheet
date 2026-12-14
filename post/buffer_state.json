@@ -285,7 +285,8 @@
     "24B": {
       "text": "【逆質問づくりシートの使い方】\n1. 知りたいこと\n2. 聞く理由\n3. 聞き方\n4. 避けること\n\n白紙に書くだけ。幹部で見せ合うところまでがセットです。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
       "dueAt": "2026-12-21T00:00:00Z",
-      "status": "pending"
+      "status": "scheduled",
+      "id": "6b2041019db49fb932eb7081"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
