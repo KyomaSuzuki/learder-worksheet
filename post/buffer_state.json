@@ -287,6 +287,11 @@
       "dueAt": "2026-12-21T00:00:00Z",
       "status": "scheduled",
       "id": "6b2041019db49fb932eb7081"
+    },
+    "01C": {
+      "text": "【記入例】サークルの理念づくり\nミッション：運動が苦手な人も、仲間と楽しく体を動かせる場をつくる\nビジョン：3年後、入部した新入生の8割が1年以上続くサークルになる\n※架空の例です\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
+      "dueAt": "2026-12-22T00:00:00Z",
+      "status": "pending"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
