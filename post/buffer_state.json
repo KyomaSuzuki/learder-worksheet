@@ -297,7 +297,8 @@
     "02C": {
       "text": "【記入例】サークルのSWOT分析\nS 強み：初心者歓迎の雰囲気／コートを無料で使える\nW 弱み：幹部に仕事が集中／SNSの更新が止まっている\n※架空の例です\nhttps://learder-worksheet.hiyokingofheart.workers.dev/",
       "dueAt": "2026-12-23T00:00:00Z",
-      "status": "pending"
+      "status": "scheduled",
+      "id": "6b229f388148cfba3901b616"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
