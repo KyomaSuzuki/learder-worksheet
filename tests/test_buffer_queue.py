@@ -13,9 +13,12 @@ spec.loader.exec_module(q)
 class QueueTests(unittest.TestCase):
     def test_drafts_are_interleaved(self):
         posts = q.drafts()
-        self.assertEqual(len(posts), 120)
+        self.assertEqual(len(posts), 275)
         self.assertEqual([p['key'] for p in posts[:3]], ['01A', '02A', '03A'])
-        self.assertEqual(posts[24]['key'], '01B')
+        self.assertEqual(posts[24]['key'], '25A')
+        self.assertIn('5W2H企画シート', posts[24]['text'])
+        self.assertEqual(posts[55]['key'], '01B')
+        self.assertEqual(posts[-1]['key'], '55E')
 
     def test_japan_nine_and_cutoff(self):
         for instant, day in [('2026-10-30T11:00:00+00:00', 31), ('2026-10-30T23:50:00+00:00', 1)]:

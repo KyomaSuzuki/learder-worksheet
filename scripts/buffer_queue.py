@@ -13,22 +13,34 @@ ROOT = Path(__file__).resolve().parents[1]
 STATE = ROOT / 'post/buffer_state.json'
 UTC = dt.timezone.utc
 
-def drafts():
-    source = (ROOT / 'post/x_posts.md').read_text()
+SOURCES = (
+    ('post/x_posts.md', 24),
+    ('post/x_posts_part2.md', 31),
+)
+SITE_URL = 'https://learder-worksheet.hiyokingofheart.workers.dev/'
+
+def _load_topics(relative_path, expected_count):
+    source = (ROOT / relative_path).read_text()
     sections = re.split(r'^## \d+\. ', source, flags=re.M)[1:]
     topics = []
     for section in sections:
         section = section.split('## 共通投稿')[0]
         blocks = re.findall(r'\*\*案([A-E])\*\*[^\n]*\n\s*```\n(.*?)\n```', section, re.S)
         if len(blocks) != 5:
-            raise RuntimeError('Each topic must have five drafts')
+            raise RuntimeError(f'Each topic in {relative_path} must have five drafts')
         topics.append(dict(blocks))
-    if len(topics) != 24:
-        raise RuntimeError('Expected 24 topics')
+    if len(topics) != expected_count:
+        raise RuntimeError(f'Expected {expected_count} topics in {relative_path}')
+    return topics
+
+def drafts():
+    topics = []
+    for path, expected_count in SOURCES:
+        topics.extend(_load_topics(path, expected_count))
     result = []
     for variant in 'ABCDE':
         for i, topic in enumerate(topics, 1):
-            text = topic[variant].replace('[サイトURL]', 'https://learder-worksheet.hiyokingofheart.workers.dev/').strip()
+            text = topic[variant].replace('[サイトURL]', SITE_URL).strip()
             # Conservative count: emoji sequences count separately; never underestimate.
             plain = re.sub(r'https?://\S+', 'x' * 23, unicodedata.normalize('NFC', text))
             weight = sum(1 if ord(c) <= 0x10ff or 0x2000 <= ord(c) <= 0x200d or 0x2010 <= ord(c) <= 0x201f or 0x2032 <= ord(c) <= 0x2037 else 2 for c in plain)
@@ -137,7 +149,7 @@ def run(publish=False, now=None):
         if due.date() in occupied or len(scheduled) + count >= 10:
             continue
         if not available:
-            print('All 120 drafts used; no repeats will be scheduled')
+            print(f'All {len(queue)} drafts used; no repeats will be scheduled')
             break
         draft = available.pop(0)
         due_at = due.isoformat().replace('+00:00', 'Z')
