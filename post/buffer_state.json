@@ -309,7 +309,8 @@
     "26A": {
       "text": "対策を考える前に、原因を木にしてみて\n\n「ロジックツリー」を無料で公開しました。意味・狙い・効果と記入例つき。印刷して書き込めます。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/\n#学生起業 #大学生",
       "dueAt": "2026-12-25T00:00:00Z",
-      "status": "pending"
+      "status": "scheduled",
+      "id": "6b24feffd863b8b41db77f3a"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
