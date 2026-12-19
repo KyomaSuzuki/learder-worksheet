@@ -315,7 +315,8 @@
     "27A": {
       "text": "忙しいのに、大事なことが進まない人へ\n\n「優先順位マトリクス」を無料で公開しました。意味・狙い・効果と記入例つき。印刷して書き込めます。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/\n#サークル運営 #学生団体",
       "dueAt": "2026-12-26T00:00:00Z",
-      "status": "pending"
+      "status": "scheduled",
+      "id": "6b264b064d1fecd24a9bed8a"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
