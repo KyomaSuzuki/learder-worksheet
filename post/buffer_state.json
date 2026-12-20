@@ -317,6 +317,11 @@
       "dueAt": "2026-12-26T00:00:00Z",
       "status": "scheduled",
       "id": "6b264b064d1fecd24a9bed8a"
+    },
+    "28A": {
+      "text": "「頑張る」だけの目標を、数字で測れる形に\n\n「OKRシート」を無料で公開しました。意味・狙い・効果と記入例つき。印刷して書き込めます。\nhttps://learder-worksheet.hiyokingofheart.workers.dev/\n#サークル運営 #学生団体",
+      "dueAt": "2026-12-27T00:00:00Z",
+      "status": "pending"
     }
   },
   "channel_id": "6ae486d22f1f5ed6481f0edd"
